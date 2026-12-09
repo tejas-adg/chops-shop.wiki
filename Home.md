@@ -1,14 +1,16 @@
 # Chop’s Shop Engineering Wiki
 
-**Reading edition: V1.0.2 · A Shared Sky**
+**Reading edition: V1.0.3 · A Shared Sky**
 
 Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens.
 
-[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.2) · [Source snapshot](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.3) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
 
 **Patch notes:** [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map) | [V1.0.0 source checkpoint](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0)
 
 [GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests) | [V1.0.1 patch notes](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks)
+
+**V1.0.3:** [The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop) documents the shutdown render and real reboot. The original reference chapters and indexes below remain pinned to their v1.0.2 source checkpoint.
 
 ## Read it like a tour, or like a repair manual
 
@@ -19,7 +21,7 @@ Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical roo
 5. **[From AU to pixels](https://github.com/tejas-adg/chops-shop/wiki/From-AU-to-Pixels)** — Kepler’s equation, camera framing, lunar light, compressed distances and labels.
 6. **[The Earth and the road](https://github.com/tejas-adg/chops-shop/wiki/The-Earth-and-the-Road)** — Ray–sphere geometry, marker-aware rotation and honest closure timestamps.
 7. **[The live instruments](https://github.com/tejas-adg/chops-shop/wiki/The-Live-Instruments)** — Weather, METAR, market data and read-only Pi hardware telemetry.
-8. **[File map](https://github.com/tejas-adg/chops-shop/wiki/File-Map)** — All 34 tagged paths, including fixtures, binary assets and docs.
+8. **[File map](https://github.com/tejas-adg/chops-shop/wiki/File-Map)** — All paths in the v1.0.2 reference snapshot, including fixtures, binary assets and docs.
 9. **[Function index](https://github.com/tejas-adg/chops-shop/wiki/Function-Index)** — Every Python definition in the tag, including nested helpers and tests.
 10. **[Verification and failure modes](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes)** — Reproduce render and GUI checks; know what each one does and does not prove.
 

@@ -34,3 +34,5 @@ The terminal version arranges independent programs with tmux and represents pict
 V1.0.1 is a userspace source patch. It changes neither seat management nor kernel configuration, and does not install a service. A portable installation that sets a separate core directory should update bundled helper scripts deliberately and leave its private runtime JSON/log files in place. During verification, the checkout ran under an isolated headless Wayland compositor, not on the physical dashboard’s live surface.
 
 Next: [Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame) · [Deployment details](https://github.com/tejas-adg/chops-shop/blob/e0477231df9093b7123d62eec136f93c0646a3e3/docs/deployment.md)
+
+**V1.0.3 follow-up:** [The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop) covers opt-in shutdown integration, the failed real handoff and the final validation. This chapter's original source anchors remain on v1.0.2.

@@ -1,7 +1,8 @@
 [![Chop’s Shop: Chop sits in his plum armchair](https://raw.githubusercontent.com/wiki/tejas-adg/chops-shop/chops-shop-banner.svg)](https://github.com/tejas-adg/chops-shop/wiki)
 
-**Engineering wiki · V1.0.2**
+**Engineering wiki · V1.0.3**
 
+- [V1.0.3: The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop)
 - [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map)
 - [Start here](https://github.com/tejas-adg/chops-shop/wiki)
 - [Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process)
@@ -16,4 +17,4 @@
 - [Verification and failure modes](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes)
 - [GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests)
 
-[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.2) · [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.3) · [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)

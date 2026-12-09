@@ -29,3 +29,5 @@ CHOP_OFFLINE=1 CHOP_EXPECT_PIXEL_SKY=1 CHOP_EXPECT_PIXEL_CORNER=1 sh ./run-shop 
 When testing visual changes, compare the same time and seeded state first, then let the instrument run at several times. A screenshot can make a camera look excellent just because Mars happened to fit that evening.
 
 [Back to the wiki home](https://github.com/tejas-adg/chops-shop/wiki)
+
+**V1.0.3 follow-up:** [The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop) covers opt-in shutdown integration, the failed real handoff and the final validation. This chapter's original source anchors remain on v1.0.2.
