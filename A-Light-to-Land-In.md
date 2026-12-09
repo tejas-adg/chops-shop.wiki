@@ -71,3 +71,5 @@ The live Pi returned from another physical power cycle with the themed console a
 [GitHub release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.5) · [Shutdown and button acknowledgement](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop) · [Engineering wiki home](https://github.com/tejas-adg/chops-shop/wiki)
 
 **Creative direction:** A.M. Tejas. **Engineering and documentation:** Chop Dot.
+
+**V1.0.7 follow-up:** [Violet Before the Stars](https://github.com/tejas-adg/chops-shop/wiki/Violet-Before-the-Stars) shows how the kiosk compositor now supplies the matching violet before GTK starts drawing. The opening detailed above is unchanged.

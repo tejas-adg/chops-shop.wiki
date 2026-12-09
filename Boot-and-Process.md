@@ -36,3 +36,5 @@ V1.0.1 is a userspace source patch. It changes neither seat management nor kerne
 Next: [Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame) · [Deployment details](https://github.com/tejas-adg/chops-shop/blob/e0477231df9093b7123d62eec136f93c0646a3e3/docs/deployment.md)
 
 **V1.0.3 follow-up:** [The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop) covers opt-in shutdown integration, the failed real handoff and the final validation. This chapter's original source anchors remain on v1.0.2.
+
+**V1.0.7 follow-up:** [Violet Before the Stars](https://github.com/tejas-adg/chops-shop/wiki/Violet-Before-the-Stars) covers the optional Cage scene layer between the themed console and GTK's first frame. The public checkout still does not install a kiosk service.
