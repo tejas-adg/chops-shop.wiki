@@ -4,6 +4,12 @@
 
 The screen dims immediately, then a diagonal wave clears dividers, ink, and art. Each letter scrambles without moving its cell. The violet field and live stars survive the wipe, and the last thing the viewer sees is whatever Chop was already doing. Tejas widened the final opening, not the dog's pose or the camera's target. That version is the one we kept.
 
+## The moment the button answers
+
+On the first physical-button test, one quick tap made the dashboard dim before the diagonal curtain was visibly underway. That instant-looking dip is a receipt: the Shop let Tejas know the press registered before the longer goodbye started.
+
+The tap arrives as Linux `KEY_POWER`; logind asks for an orderly power-off and sends `PrepareForShutdown(true)`. On the first shutdown draw, Cairo darkens the dashboard by 15%, holds that level for 120 ms on the animation clock, then eases it out over 480 ms. Chop's room is drawn after that overlay and stays lit. It's not a monitor brightness change, and it's intentionally absent from the opening. The timings describe the rendering effect, not a measurement from the switch to the screen. [Implementation note](https://github.com/tejas-adg/chops-shop/blob/877f0730319474d07e1b260cd4de65900bfabc15/docs/shutdown-animation.md#the-first-frame-is-the-receipt).
+
 ## Read the source in runtime order
 
 | Stage | Tagged source | What to look for |
