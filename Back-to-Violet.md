@@ -39,6 +39,10 @@ The current boot console and the last app frame share the same color on the home
 - Run `sh ./run-shop --shutdown-smoke` in a disposable graphical session to exercise GTK drawing and terminal-frame dispatch with offline feeds. A separate fake system bus can test inhibitor lifetime without operating the host shutdown. Use the [deployment guide](https://github.com/tejas-adg/chops-shop/blob/v1.0.6/docs/deployment.md) for the opt-in policy.
 - A no-power test verifies the painted result and return to the dashboard, not the physical display behavior after the next handoff.
 
+## Mantel rehearsal
+
+The running kiosk dimmed and then brightened without a display reset. A Wayland capture of the previously dimmed Corner region reached the exact `RGB(56,35,60)` at the end and stayed there until the no-power preview returned to normal. The boot ID did not change and the shutdown-delay inhibitor was still registered afterward. This was an on-device rehearsal, not a new physical power-off test.
+
 ## Reading the changes in source order
 
 1. [Transition timing](https://github.com/tejas-adg/chops-shop/blob/v1.0.6/gui/shop_goodnight.py) is pure apart from the Cairo calls: `scene_opacity` models the recovery, `spotlight` computes the tracking gradient, and `Timing.finished` combines the visual clock with the separate feed gate. No branch lets early feed readiness accelerate a visual cue.
