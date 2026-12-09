@@ -1,8 +1,8 @@
-# Chop’s Shop Engineering Wiki
+# Chop’s Shop Operating System: Engineering Wiki
 
-**Reading edition: V1.0.7 · A Shared Sky**
+**Working preview: v1.0.7 · Bootable image in planning**
 
-Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens.
+Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens, and how the working preview fits into the [full operating system plan](https://github.com/tejas-adg/chops-shop/wiki/Operating-System-Overview). There is no public flashable image yet.
 
 [Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.7) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
 

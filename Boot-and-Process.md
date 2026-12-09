@@ -1,5 +1,7 @@
 # Boot and process boundaries
 
+This page documents the working [graphical preview](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.7). The [operating system overview](https://github.com/tejas-adg/chops-shop/wiki/Operating-System-Overview) describes the planned Pi 5 image and which parts each project supplies.
+
 ## Where the Shop sits
 
 ```text
@@ -15,6 +17,10 @@ Power → Pi firmware → Linux kernel → Raspberry Pi OS userspace
 ```
 
 The public launcher does not run the whole diagram. The Pi must already boot, and the regular user must have a display session or a local seat for Cage. The original boot intro was userspace; V1 packages neither the intro nor the home machine’s service configuration. The optional tmux view is an **alternative invocation**, not a prerequisite or a child of the graphical process. No kernel image, login policy, SSH configuration, fan-control policy or OS-wide cursor policy is installed by this release.
+
+## What changes in a full image
+
+A future Chop’s Shop Operating System image would arrange the boot files, system packages and Shop startup before the card is flashed. The Pi firmware and upstream Linux still do their normal jobs. The installed settings would start the intro, the compositor and the graphical experience automatically. This future build does not change what v1.0.7 ships, and does not require copying the complete upstream source trees into the Chop’s Shop repository.
 
 ## Read the launchers
 

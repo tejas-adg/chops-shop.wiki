@@ -1,6 +1,8 @@
 [![Chop’s Shop: Chop sits in his plum armchair](https://raw.githubusercontent.com/wiki/tejas-adg/chops-shop/chops-shop-banner.svg)](https://github.com/tejas-adg/chops-shop/wiki)
 
-**Engineering wiki · V1.0.7**
+**Chop’s Shop Operating System**
+
+- [Operating system overview](https://github.com/tejas-adg/chops-shop/wiki/Operating-System-Overview)
 
 - [V1.0.7: Violet Before the Stars](https://github.com/tejas-adg/chops-shop/wiki/Violet-Before-the-Stars)
 - [V1.0.6: Back to Violet](https://github.com/tejas-adg/chops-shop/wiki/Back-to-Violet)
