@@ -21,7 +21,7 @@ These two panels share a shelf, not a projection. The globe is an orthographic v
 
 V1.0.1 suppresses the two internal strokes around the map pair while retaining the outer section rule owned by the GTK app. It also uses regular weight for both inner subheadings. The crop, raster extents, projection, map data, and time-label semantics are unchanged in the tag.
 
-**Live follow-up:** after the tag, ChopPi removed both inner subheadings entirely and reassigned the reclaimed vertical space to the graphics. At the reference 424×208 pane, the globe’s square blit target increased from 161 to 175 px and moved upward 15 px. The corridor raster’s top moved upward 16 px with its width and lower edge held fixed. That is a viewport/layout change, not a change to the longitude/latitude bounds, lane closure filter, or source timestamp.
+**Live follow-up:** After the tag, ChopPi removed both inner subheadings. At the 424 by 208 reference size, the square globe blit grew from 161 to 175 px and moved up 15 px. The corridor raster starts 14 px higher and ends 10 px lower than the tagged layout, with the same width. The Caltrans source timestamp now occupies the gap above the raster rather than a footer; the report-age color still comes from the same comparison against the wall clock. This reallocates pixels within the viewport and does not change the geographic bounding box, closure selection, or source timestamp.
 
  The strokes were a horizontal rule below the outer title and a vertical rule between the globe and corridor.
 
