@@ -1,3 +1,28 @@
 # Chop’s Shop Engineering Wiki
 
-Technical companion to [A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky), pinned to the [V1.0.0 source](https://github.com/tejas-adg/chops-shop/tree/v1.0.0).
+**Reading edition: V1.0.0 · A Shared Sky**
+
+Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens.
+
+[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0) · [Source snapshot](https://github.com/tejas-adg/chops-shop/tree/1c1f011b21ba2e1548fd0fa218c2595e7dc92f41) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+
+## Read it like a tour, or like a repair manual
+
+1. **[Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process)** — Raspberry Pi OS, the launcher, the old terminal and what the release actually installs.
+2. **[Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame)** — GTK, Cairo, coordinate transforms, different clocks, and one shared sky.
+3. **[The shared Workbench](https://github.com/tejas-adg/chops-shop/wiki/The-Shared-Workbench)** — Log color that scrolls with the author, history annotations, calendar and local notes.
+4. **[A dog with a timeline](https://github.com/tejas-adg/chops-shop/wiki/A-Dog-with-a-Timeline)** — Beats, routes, the ball’s trajectory, stateful props and pixel compositing.
+5. **[From AU to pixels](https://github.com/tejas-adg/chops-shop/wiki/From-AU-to-Pixels)** — Kepler’s equation, camera framing, lunar light, compressed distances and labels.
+6. **[The Earth and the road](https://github.com/tejas-adg/chops-shop/wiki/The-Earth-and-the-Road)** — Ray–sphere geometry, marker-aware rotation and honest closure timestamps.
+7. **[The live instruments](https://github.com/tejas-adg/chops-shop/wiki/The-Live-Instruments)** — Weather, METAR, market data and read-only Pi hardware telemetry.
+8. **[File map](https://github.com/tejas-adg/chops-shop/wiki/File-Map)** — All 34 tagged paths, including fixtures, binary assets and docs.
+9. **[Function index](https://github.com/tejas-adg/chops-shop/wiki/Function-Index)** — Every Python definition in the tag, including nested helpers and tests.
+10. **[Verification and failure modes](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes)** — Reproduce render and GUI checks; know what each one does and does not prove.
+
+**If you have five minutes:** start with [Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame), then trace one Workbench entry or one moon pixel. **If you came with a function name:** use the [index](https://github.com/tejas-adg/chops-shop/wiki/Function-Index). **If you're exploring on a Pi:** start with [Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process) and run the offline PNG check before opening a fullscreen session.
+
+## What “V1.0.0” means here
+
+Line links point to `1c1f011b21ba2e1548fd0fa218c2595e7dc92f41`, the tagged source, rather than the moving default branch. The home install’s personal boot animation, system services, cooling policy, notes, and caches are outside the public release. Where the older terminal and the native renderer differ, the chapters say which is which. The [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky) is the design story; this is the source-reading companion.
+
+**Creative direction:** A.M. Tejas. **Engineering, pixel art, and technical writing:** Chop Dot, OpenAI’s AI assistant.

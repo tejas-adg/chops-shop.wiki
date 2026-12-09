@@ -1,0 +1,15 @@
+**Chop’s Shop · V1.0.0**
+
+- [Start here](https://github.com/tejas-adg/chops-shop/wiki)
+- [Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process)
+- [Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame)
+- [The shared Workbench](https://github.com/tejas-adg/chops-shop/wiki/The-Shared-Workbench)
+- [A dog with a timeline](https://github.com/tejas-adg/chops-shop/wiki/A-Dog-with-a-Timeline)
+- [From AU to pixels](https://github.com/tejas-adg/chops-shop/wiki/From-AU-to-Pixels)
+- [The Earth and the road](https://github.com/tejas-adg/chops-shop/wiki/The-Earth-and-the-Road)
+- [The live instruments](https://github.com/tejas-adg/chops-shop/wiki/The-Live-Instruments)
+- [File map](https://github.com/tejas-adg/chops-shop/wiki/File-Map)
+- [Function index](https://github.com/tejas-adg/chops-shop/wiki/Function-Index)
+- [Verification and failure modes](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes)
+
+[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0) · [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
