@@ -1,7 +1,8 @@
 [![Chop’s Shop: Chop sits in his plum armchair](https://raw.githubusercontent.com/wiki/tejas-adg/chops-shop/chops-shop-banner.svg)](https://github.com/tejas-adg/chops-shop/wiki)
 
-**Engineering wiki · V1.0.0**
+**Engineering wiki · V1.0.1**
 
+- [V1.0.1: Opposite Inks](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks)
 - [Start here](https://github.com/tejas-adg/chops-shop/wiki)
 - [Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process)
 - [Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame)
@@ -14,4 +15,4 @@
 - [Function index](https://github.com/tejas-adg/chops-shop/wiki/Function-Index)
 - [Verification and failure modes](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes)
 
-[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0) · [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.1) · [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
