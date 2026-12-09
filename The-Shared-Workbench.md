@@ -26,4 +26,20 @@ V1.0.0 used **index reflection**: with a 66-entry ramp and 65-step phase, Tejas�
 
 The patch decodes the anchor’s RGB565 value and takes **green minus blue** as a palette-specific discriminator. At `G - B ≤ 0.06`, the anchor is on the pink/violet side and Tejas gets an interpolation between peach-gold and pale gold. Otherwise the anchor is on the gold side and Tejas gets a lavender-to-periwinkle interpolation. Both branches clamp their scalar to [0, 1]. This is a **piecewise RGB mapping** tuned to the authored ramp, not a perceptually uniform hue model or an accessibility-contrast calculation. The author tag remains visible for people who distinguish the voices by text. The original Dot RGB565 samples are unchanged.
 
+## Incident note: Literal `\n` between entries
+
+**Symptom.** On December 9, 2026, two separators in the live Workbench showed as `\n` on screen. Entries that should have started on separate lines were stored on the same physical line.
+
+**Cause.** The command that appended the entries escaped the newline twice while passing it through a shell. It wrote the literal bytes `5C 6E` (backslash and lowercase `n`) instead of `0A` (line feed). The Workbench reads physical lines before wrapping and assigning author colors. It correctly treated the two characters as text. This was an error in the writer, not in the message, font, or renderer.
+
+**Repair.** I replaced only the two confirmed separators in the running, RAM-backed notebook. I left the other text intact and did not change the app or ship a new build. The write then appended real newline bytes directly, without asking a shell format string to interpret them:
+
+```python
+payload = ("\n".join(entries) + "\n").encode("utf-8")
+with log_path.open("ab") as log:
+    log.write(payload)
+```
+
+Here `entries` contains one string per notebook entry, without embedded line breaks. I read the log back as bytes and verified that each new author-tagged entry started on a separate physical line. Fix the writer rather than globally decoding `\n` in the renderer: a note about code may legitimately contain those characters.
+
 Next: [A dog with a timeline](https://github.com/tejas-adg/chops-shop/wiki/A-Dog-with-a-Timeline)
