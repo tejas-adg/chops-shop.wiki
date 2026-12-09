@@ -1,7 +1,8 @@
 [![Chop’s Shop: Chop sits in his plum armchair](https://raw.githubusercontent.com/wiki/tejas-adg/chops-shop/chops-shop-banner.svg)](https://github.com/tejas-adg/chops-shop/wiki)
 
-**Engineering wiki · V1.0.5**
+**Engineering wiki · V1.0.6**
 
+- [V1.0.6: Back to Violet](https://github.com/tejas-adg/chops-shop/wiki/Back-to-Violet)
 - [V1.0.5: A Light to Land In](https://github.com/tejas-adg/chops-shop/wiki/A-Light-to-Land-In)
 - [V1.0.3: The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop)
 - [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map)

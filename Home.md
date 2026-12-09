@@ -1,14 +1,16 @@
 # Chop’s Shop Engineering Wiki
 
-**Reading edition: V1.0.5 · A Shared Sky**
+**Reading edition: V1.0.6 · A Shared Sky**
 
 Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens.
 
-[Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.5) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.6) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
 
 **Patch notes:** [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map) | [V1.0.0 source checkpoint](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0)
 
 [GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests) | [V1.0.1 patch notes](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks)
+
+**V1.0.6:** [Back to Violet](https://github.com/tejas-adg/chops-shop/wiki/Back-to-Violet) documents the translucent closing spotlight, the plum handoff frame, and the bounded shutdown delay.
 
 **V1.0.5:** [A Light to Land In](https://github.com/tejas-adg/chops-shop/wiki/A-Light-to-Land-In) explains the violet handoff, star fade, falling spotlight, and the landing state graph.
 
