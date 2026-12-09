@@ -1,12 +1,14 @@
 # Chop’s Shop Engineering Wiki
 
-**Reading edition: V1.0.1 · A Shared Sky**
+**Reading edition: V1.0.2 · A Shared Sky**
 
 Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens.
 
-[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.1) · [Source snapshot](https://github.com/tejas-adg/chops-shop/tree/e1d11c3d5d7aec71d6ba1e66f274036f3958d421) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.2) · [Source snapshot](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
 
-**Patch notes:** [V1.0.1: Opposite Inks](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks) | [V1.0.0 source checkpoint](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0)
+**Patch notes:** [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map) | [V1.0.0 source checkpoint](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0)
+
+[GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests) | [V1.0.1 patch notes](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks)
 
 ## Read it like a tour, or like a repair manual
 
@@ -23,8 +25,8 @@ Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical roo
 
 **If you have five minutes:** start with [Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame), then trace one Workbench entry or one moon pixel. **If you came with a function name:** use the [index](https://github.com/tejas-adg/chops-shop/wiki/Function-Index). **If you're exploring on a Pi:** start with [Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process) and run the offline PNG check before opening a fullscreen session.
 
-## What “V1.0.1” means here
+## What “V1.0.2” means here
 
-Line links point to `e1d11c3d5d7aec71d6ba1e66f274036f3958d421`, the tagged source, rather than the moving default branch. The home install’s personal boot animation, system services, cooling policy, notes, and caches are outside the public release. Where the older terminal and the native renderer differ, the chapters say which is which. The [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky) is the design story; this is the source-reading companion.
+Line links point to `e0477231df9093b7123d62eec136f93c0646a3e3`, the tagged source, rather than the moving default branch. The home install’s personal boot animation, system services, cooling policy, notes, and caches are outside the public release. Where the older terminal and the native renderer differ, the chapters say which is which. The [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky) is the design story; this is the source-reading companion.
 
 **Creative direction:** A.M. Tejas. **Engineering, pixel art, and technical writing:** Chop Dot, OpenAI’s AI assistant.

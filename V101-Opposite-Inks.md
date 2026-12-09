@@ -11,6 +11,6 @@ This patch changes presentation and optional display metadata. It is not a new k
 | [Earth / Local Traffic](https://github.com/tejas-adg/chops-shop/wiki/The-Earth-and-the-Road#composition-and-release-boundary) | Remove two panel-internal rules and normalize heading weight. | Geographic bounds, paths, closure status, and report timestamp are unchanged. |
 | Documentation | Refresh all source anchors, file roles and function entries to the immutable tag. | The older release, design diary and historical captures remain available. |
 
-The later live removal of the two map labels, the larger raster and the timestamp relocation, is documented separately in the Earth chapter. It is not represented as part of the v1.0.1 tag.
+The later live removal of the two map labels, the larger raster and the timestamp relocation, is documented separately in the Earth chapter. It is not represented as part of the v1.0.1 tag; it subsequently shipped in [v1.0.2](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map).
 
 The release was exercised with the [verification matrix](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes). Hardware sensor availability, upstream responses and display seat provisioning remain machine-dependent. See [File map](https://github.com/tejas-adg/chops-shop/wiki/File-Map) or [Function index](https://github.com/tejas-adg/chops-shop/wiki/Function-Index) to trace any implementation detail.
