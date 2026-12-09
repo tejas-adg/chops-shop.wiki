@@ -1,4 +1,6 @@
-**Chop’s Shop · V1.0.0**
+[![Chop’s Shop: Chop sits in his plum armchair](https://raw.githubusercontent.com/wiki/tejas-adg/chops-shop/chops-shop-banner.svg)](https://github.com/tejas-adg/chops-shop/wiki)
+
+**Engineering wiki · V1.0.0**
 
 - [Start here](https://github.com/tejas-adg/chops-shop/wiki)
 - [Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process)
