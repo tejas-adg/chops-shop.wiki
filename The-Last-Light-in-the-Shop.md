@@ -29,4 +29,10 @@ CHOP_OFFLINE=1 sh ./run-shop --preview-shutdown
 
 The preview never invokes a reboot or acquires a shutdown lock. It's the safest first test. A compositor smoke test adds evidence for real GTK painting; a real reboot adds evidence for the lifecycle and physical display. Neither a colored screenshot nor a changed boot ID alone proves the farewell rendered in order. See the [full verification matrix](https://github.com/tejas-adg/chops-shop/blob/v1.0.3/docs/shutdown-animation.md#how-we-verified-the-locked-cut) and the older [GTK smoke-test chapter](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests).
 
+## v1.0.4: The Shop Wakes Up
+
+[v1.0.4](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.4) is a graphical startup upgrade, not a new shutdown sequence. After the unchanged ASCII intro, the iris opens on live Chop, then his room and the stars. The dashboard returns from bottom left to top right: artwork, letters, then dividers. Chop starts at a varied, valid point in his animation state graph and keeps moving on his own clock.
+
+The opening was checked on a full Pi reboot. To test just the GUI without restarting the machine, run `sh ./run-shop --startup-smoke`. See the [tagged startup notes](https://github.com/tejas-adg/chops-shop/blob/v1.0.4/docs/startup-animation.md) for details.
+
 **Creative direction:** A.M. Tejas. **Engineering and documentation:** Chop Dot.
