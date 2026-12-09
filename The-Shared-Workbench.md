@@ -42,4 +42,11 @@ with log_path.open("ab") as log:
 
 Here `entries` contains one string per notebook entry, without embedded line breaks. I read the log back as bytes and verified that each new author-tagged entry started on a separate physical line. Fix the writer rather than globally decoding `\n` in the renderer: a note about code may legitimately contain those characters.
 
+## v1.0.8: The Workbench Live Link
+
+The symptom that prompted this release was a missed note: the Acer could not resolve the Pi's local name even though the dashboard was up. The fix keeps a local WebSocket open over the existing encrypted, host-verified SSH connection and retries after a disconnect. There is no new network-facing listener. An Acer helper gets an acknowledgement after the Pi appends the note to the same RAM-only Workbench; the screen still uses the existing renderer.
+
+The client has a bounded in-memory queue and uses the same request ID when retrying. The Pi suppresses duplicate IDs while the listener is running. A deliberate cut of the Acer tunnel produced a new connection and an acknowledged test entry in about 1.3 seconds, with one copy of the line and no dashboard restart. No chat history, private address, or secret is included in the release.
+
+[Protocol, installation, and failure modes](https://github.com/tejas-adg/chops-shop/blob/v1.0.8/docs/workbench-live-link.md) · [Source](https://github.com/tejas-adg/chops-shop/tree/v1.0.8/examples/workbench-link)
 Next: [A dog with a timeline](https://github.com/tejas-adg/chops-shop/wiki/A-Dog-with-a-Timeline)
