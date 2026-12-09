@@ -20,4 +20,8 @@ Read this page with an imagined three-line log. Append a fourth line. The newest
 
 [`log-gradient.frame`](https://github.com/tejas-adg/chops-shop/blob/1c1f011b21ba2e1548fd0fa218c2595e7dc92f41/core/log-gradient.py#L59-L82) detects an exact surviving suffix/prefix overlap; if there is one, it uses an ANSI scroll-region command so older terminal cells retain their attributes, then emits just the new rows. [`main`](https://github.com/tejas-adg/chops-shop/blob/1c1f011b21ba2e1548fd0fa218c2595e7dc92f41/core/log-gradient.py#L85-L124) runs at terminal cadence and diffs the pet separately. The optional historical framebuffer path is tightly tied to one machine geometry; the portable launchers leave it alone. [Verification and failure modes](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes) explains which parts are safe to try on a normal desktop.
 
+## After V1: Opposite inks
+
+On ChopPi, Tejas noticed that reversing the gradient index could still put pink next to pink. The live Workbench now keeps Chop Dot’s original gradient and selects Tejas’s ink by the neighboring Dot line’s actual color: gold against pink or violet, and lavender against gold. New notes use the preceding Dot entry; a note attached to an older entry uses that entry’s color as its reference. Scrolling alone doesn’t change either ink. The V1.0.0 source and walkthrough above still describe the original mirrored gradient.
+
 Next: [A dog with a timeline](https://github.com/tejas-adg/chops-shop/wiki/A-Dog-with-a-Timeline)
