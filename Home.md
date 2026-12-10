@@ -1,14 +1,18 @@
 # Chop’s Shop Engineering Wiki
 
-**Reading edition: V1.0.7 · A Shared Sky**
+**Reading edition: v1.0.9 | The Room Stays Lit**
 
 Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens.
 
-[Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.7) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.9) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
 
 **Patch notes:** [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map) | [V1.0.0 source checkpoint](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0)
 
 [GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests) | [V1.0.1 patch notes](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks)
+
+**v1.0.9:** [The Room Stays Lit](https://github.com/tejas-adg/chops-shop/wiki/The-Room-Stays-Lit) explains the 3.2-second startup-to-live handoff, the missing blink, the Afterglow Display, and the Workbench's one-page restart snapshot.
+
+**v1.0.8:** [The Workbench Live Link](https://github.com/tejas-adg/chops-shop/wiki/The-Shared-Workbench#v108-the-workbench-live-link) documents the encrypted local delivery and reconnect test.
 
 **V1.0.7:** [Violet Before the Stars](https://github.com/tejas-adg/chops-shop/wiki/Violet-Before-the-Stars) explains why the compositor must paint violet before GTK and what the physical power test confirmed.
 

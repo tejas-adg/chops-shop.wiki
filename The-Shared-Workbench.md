@@ -49,4 +49,9 @@ The symptom that prompted this release was a missed note: the Acer could not res
 The client has a bounded in-memory queue and uses the same request ID when retrying. The Pi suppresses duplicate IDs while the listener is running. A deliberate cut of the Acer tunnel produced a new connection and an acknowledged test entry in about 1.3 seconds, with one copy of the line and no dashboard restart. No chat history, private address, or secret is included in the release.
 
 [Protocol, installation, and failure modes](https://github.com/tejas-adg/chops-shop/blob/v1.0.8/docs/workbench-live-link.md) · [Source](https://github.com/tejas-adg/chops-shop/tree/v1.0.8/examples/workbench-link)
+
+## v1.0.9: One page through a clean restart
+
+The normal Workbench feed remains RAM-backed. On installs with the opt-in power integration enabled, a clean shutdown preserves only the visible viewport (up to 56 rendered rows) in one replaceable, private local snapshot. A dashboard-only rehearsal neither writes the snapshot nor reloads a copy from the current boot. [The Room Stays Lit](https://github.com/tejas-adg/chops-shop/wiki/The-Room-Stays-Lit#a-notebook-that-keeps-one-page-not-an-archive) documents that narrow exception to the v1.0.8 behavior, as well as the two rendering fixes that keep notebook lettering steady at handoff.
+
 Next: [A dog with a timeline](https://github.com/tejas-adg/chops-shop/wiki/A-Dog-with-a-Timeline)
