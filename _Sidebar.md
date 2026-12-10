@@ -1,6 +1,8 @@
 [![Chop’s Shop: Chop sits in his plum armchair](https://raw.githubusercontent.com/wiki/tejas-adg/chops-shop/chops-shop-banner.svg)](https://github.com/tejas-adg/chops-shop/wiki)
 
-**Engineering wiki | v1.0.9**
+**Engineering wiki | v1.1.2**
+
+- [v1.1.2: A Place for Progress](https://github.com/tejas-adg/chops-shop/wiki/A-Place-for-Progress)
 
 - [v1.0.9: The Room Stays Lit](https://github.com/tejas-adg/chops-shop/wiki/The-Room-Stays-Lit)
 - [v1.0.8: The Workbench Live Link](https://github.com/tejas-adg/chops-shop/wiki/The-Shared-Workbench#v108-the-workbench-live-link)
@@ -22,4 +24,4 @@
 - [Verification and failure modes](https://github.com/tejas-adg/chops-shop/wiki/Verification-and-Failure-Modes)
 - [GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests)
 
-[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.9) · [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.1.2) · [Diary](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
