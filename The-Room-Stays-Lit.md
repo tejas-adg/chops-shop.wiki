@@ -61,3 +61,7 @@ The two airport groups show compact IATA codes while the NOAA lookup continues t
 This is a desktop release, not a new Raspberry Pi OS distribution image. Machine-local cooling, hardware configuration, and personal runtime data are not part of the release.
 
 **Creative direction and on-display acceptance:** A.M. Tejas. **Engineering and technical writing:** Chop Dot.
+
+## v1.1.1: Starlight at the Seam
+
+The first soft-edge patch only blended the original top band. The refined [v1.1.1 desktop release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.1.1) instead extends the shared, animated starfield under the upper wall. The wall is drawn into an alpha surface: the first two native rows are clear, followed by a smooth increase to full opacity. The final fade is 10 rows, two rows higher than the 12-row mantel rehearsal. Only the wall gets this treatment; framed art, props, and the lower wall stay opaque. A compositor regression test checks that the same star pixels carry through at the top, become progressively fainter, and disappear under the opaque wall.
