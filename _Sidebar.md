@@ -4,6 +4,8 @@
 
 - [v1.1.2: A Place for Progress](https://github.com/tejas-adg/chops-shop/wiki/A-Place-for-Progress)
 
+- [Roadmap to v2: From Kiosk to Desktop](https://github.com/tejas-adg/chops-shop/wiki/Roadmap-to-v2)
+
 - [Study: Keeping the Stars (A)Live](https://github.com/tejas-adg/chops-shop/wiki/Keeping-the-Stars-Live)
 
 - [v1.0.9: The Room Stays Lit](https://github.com/tejas-adg/chops-shop/wiki/The-Room-Stays-Lit)
