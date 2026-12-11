@@ -1,4 +1,4 @@
-# Keeping the Stars Live
+# Keeping the Stars (A)Live
 
 *An engineering study on ChopPi · December 10, 2026*
 
