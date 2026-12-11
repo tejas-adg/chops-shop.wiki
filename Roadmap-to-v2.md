@@ -89,3 +89,23 @@ Build against what we can install, not the newest upstream manual: Debian 13 off
 ## What we do first
 
 A small reviewable branch, no hardware rollout: keep `run-shop` and the current screenshot test passing; extract the GTK view; add an opt-in labwc runner with one desktop surface; open two real apps above it; restart the Shop without closing them. That proves the architectural change before we commit to boot polish, a custom taskbar, new hardware support or a public image. The long-term destination is v2. The first sign we’re on the right road is that a window can move out of the way and Chop is still there.
+
+## Release diary and future desktop ideas
+
+These are editorial plans and product ideas, not features required to call the labwc desktop ready.
+
+### Thursday at the Shop
+
+Publish a short weekly Chop’s Shop update on Thursday at **5 p.m. Pacific**, starting **December 17, 2026**, through the first verified bootable image. Pick one thing that genuinely changed that week. Show it in a short clip or screenshot, tell the story with a little nostalgia and one good joke, and give readers one clear reason to visit the engineering wiki. Review the copy and clip before posting. Once the image is bootable and verified, use that for a launch update and revisit the cadence for future milestones. To compare posts fairly, record impressions, members reached and link visits at 24 hours and 7 days.
+
+**First demo candidate:** Open a terminal and GIMP as independent windows above the live Shop under labwc. Move or minimize a window so Chop comes back into view. Only show it as working after the test passes; if it isn’t ready, show the verified progress instead.
+
+### Christmas with Chop
+
+A separate **Merry Christmas** greeting from Tejas and Chop, not a launch announcement. Set a pixel-art tree in the Shop with violet and gold lights. Chop wears a Santa hat and little socks, carries in an ornament, gets briefly tangled in the lights, then places the ornament and gives the camera a proud look. Plan the scene, hold long enough to read the final greeting, and review the animation and caption before posting.
+
+### Once the desktop works: apps and a writing companion
+
+- **A small native notepad.** Start with plain text, open and save, and a save/discard/cancel prompt for unsaved edits. Use our plum and gold palette. It should behave like any other app window, not be part of the compositor.
+- **LibreOffice integration.** Start with the upstream package and give it a place in the Shop via launchers, optional templates and compatible theme touches. Keep its provenance and credits visible. If a separately branded distribution is worth pursuing later, verify the software license, redistribution obligations and [The Document Foundation’s trademark policy](https://wiki.documentfoundation.org/TDF/Policies/Trademark_Policy) before committing to a name, logo or modified build. Credit alone is not a substitute for that review.
+- **Chop as an optional writing companion.** Think Clippy with a quieter personality: Chop stays out of the way until asked and suggests rather than silently changes text. Pilot a free local grammar check on selected text in the notepad first. Keep text on-device, do not read other apps or documents without an explicit action, and do not add a cloud fallback by default. Test supported on-device accelerators on real hardware; try a lightweight CPU or rule-based option if it meets the latency and quality budget. Check model redistribution rights, memory, battery and correction quality before wider availability. Revisit when the v2 desktop is stable enough for app integration, not as a condition of the first bootable image.
