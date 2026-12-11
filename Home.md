@@ -28,6 +28,8 @@ Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical roo
 
 **V1.0.3:** [The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop) documents the shutdown render and real reboot. The original reference chapters and indexes below remain pinned to their v1.0.2 source checkpoint.
 
+**Engineering study:** [Keeping the Stars Live](https://github.com/tejas-adg/chops-shop/wiki/Keeping-the-Stars-Live) compares Cairo, GPU-drawn stars, and reusable artwork on ChopPi. The live rendering and release are unchanged.
+
 ## Read it like a tour, or like a repair manual
 
 1. **[Boot and process boundaries](https://github.com/tejas-adg/chops-shop/wiki/Boot-and-Process)** — Raspberry Pi OS, the launcher, the old terminal and what the release actually installs.

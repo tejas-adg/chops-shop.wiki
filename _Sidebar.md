@@ -4,6 +4,8 @@
 
 - [v1.1.2: A Place for Progress](https://github.com/tejas-adg/chops-shop/wiki/A-Place-for-Progress)
 
+- [Study: Keeping the Stars Live](https://github.com/tejas-adg/chops-shop/wiki/Keeping-the-Stars-Live)
+
 - [v1.0.9: The Room Stays Lit](https://github.com/tejas-adg/chops-shop/wiki/The-Room-Stays-Lit)
 - [v1.0.8: The Workbench Live Link](https://github.com/tejas-adg/chops-shop/wiki/The-Shared-Workbench#v108-the-workbench-live-link)
 - [V1.0.7: Violet Before the Stars](https://github.com/tejas-adg/chops-shop/wiki/Violet-Before-the-Stars)
