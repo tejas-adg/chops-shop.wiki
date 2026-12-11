@@ -1,14 +1,20 @@
 # Chop’s Shop Engineering Wiki
 
-**Reading edition: v1.0.9 | The Room Stays Lit**
+**Reading edition: v1.1.2 | A Place for Progress**
 
 Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical room on a Raspberry Pi: the Moon is drawn from light and geometry, a dog remembers where he left his ball, and a line of text keeps its color as it scrolls away. This wiki explains how each of those things happens.
 
-[Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.9) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
+[Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.1.2) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
 
 **Patch notes:** [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map) | [V1.0.0 source checkpoint](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0)
 
 [GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests) | [V1.0.1 patch notes](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks)
+
+**v1.1.2:** [A Place for Progress](https://github.com/tejas-adg/chops-shop/wiki/A-Place-for-Progress) adds live Workbench progress rows for remote jobs. Finished rows join the log and scroll with the rest of the notebook, without a reload.
+
+**v1.1.1:** [Starlight at the Seam](https://github.com/tejas-adg/chops-shop/releases/tag/v1.1.1) lets the dashboard's moving stars show through the upper edge of Chop's Corner while leaving the furniture and lower wall opaque.
+
+**v1.0.10:** [A Soft Edge](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.10) fades the top three pixels of the wall into the violet sky, leaving the rest of the artwork unchanged.
 
 **v1.0.9:** [The Room Stays Lit](https://github.com/tejas-adg/chops-shop/wiki/The-Room-Stays-Lit) explains the 3.2-second startup-to-live handoff, the missing blink, the Afterglow Display, and the Workbench's one-page restart snapshot.
 
