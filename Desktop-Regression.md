@@ -50,3 +50,5 @@ Inspect `report.json` and `frames.csv`. PNG strips show the two crops, absolute 
 ## Evidence boundaries
 
 Keep four independent results for Cage parity, v2-only behavior, external correctness and physical hardware. A simulated boot cannot certify an image boot or power-off on a Pi. Use disposable profiles with synthetic notes, fake coordinates and offline inputs. Real Workbench history stays in RAM. No private images, real routes, credentials or personalized feeds belong on this wiki.
+
+See [upstream test integration](Upstream-Test-Integration) for version-matched dependency controls and the first VirtualBox run.

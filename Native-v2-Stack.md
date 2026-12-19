@@ -27,3 +27,5 @@
 Source portability is the goal, not a claim of universal distro support. Labwc and the graphics, seat and integration dependencies need compatible versions. Use distro packages or pinned upstream source builds and document that combination.
 
 [Roadmap to v2](Roadmap-to-v2) · [Independent desktop regression testing](Desktop-Regression)
+
+See [upstream test integration](Upstream-Test-Integration) for version-matched dependency controls and the first VirtualBox run.
