@@ -111,3 +111,59 @@ A separate **Merry Christmas** greeting from Tejas and Chop, not a launch announ
 - **Chop as an optional writing companion.** Think Clippy with a quieter personality: Chop stays out of the way until asked and suggests rather than silently changes text. Pilot a free local grammar check on selected text in the notepad first. Keep text on-device, do not read other apps or documents without an explicit action, and do not add a cloud fallback by default. Test supported on-device accelerators on real hardware; try a lightweight CPU or rule-based option if it meets the latency and quality budget. Check model redistribution rights, memory, battery and correction quality before wider availability. Revisit when the v2 desktop is stable enough for app integration, not as a condition of the first bootable image.
 
 [Independent desktop benchmark and feature tests](v2-Desktop-Benchmark)
+
+
+## The v2 workshop: feature owners and independent QA
+
+We’re organizing the v2 port like a small desktop team. Each feature gets one dedicated Codex task with a clear owner and working notes. The owner studies that feature in the current Cage version, ports it into the native session, and hands over something another person can run and inspect. A separate Codex task tests across features. Tejas and Chop Dot set the order, resolve shared decisions and coordinate the handoffs.
+
+### Who owns what?
+
+```mermaid
+flowchart TB
+  LEAD["Tejas and Chop Dot<br/>Scope, sequencing and integration"]
+  SKY["Sky owner<br/>Violet background and seeded stars"]
+  GLOBE["Globe owner<br/>Globe, illumination and dynamic markers"]
+  SOLAR["Solar Instrument owner<br/>Rendering and view configurations"]
+  NEXT["Later feature owners<br/>One task per agreed feature"]
+  QA["Independent QA<br/>One shared tester across features"]
+  LEAD --> SKY
+  LEAD -. later .-> GLOBE
+  LEAD -. later .-> SOLAR
+  LEAD -. later .-> NEXT
+  LEAD --> QA
+```
+
+| Role | Responsibility | Status |
+| --- | --- | --- |
+| **Tejas and Chop Dot · project leads** | Agree on which behavior stays and which changes. Coordinate shared interfaces, capture conditions and the QA handoff. | Active |
+| **Sky · feature developer** | Own the violet background and natural twinkle, plus test-only seed, reset and frame-time controls. Start with a 1920×1080, 1× nested labwc window in Ubuntu26; GNOME stays in place. | First implementation task |
+| **Globe · feature developer** | Own globe views, year-round illumination and dynamic markers as one feature area. | Planned |
+| **Solar Instrument · feature developer** | Own the instrument and its view configurations, including how each view responds to fixed inputs. | Planned |
+| **Desktop Regression · independent QA** | Own the locked comparison rules, held-back cases and verdict. Reuse the existing tester so developers don’t grade their own work. | Test kit verified on synthetic inputs; real parity pending |
+
+Use **GPT‑6.3 Astra with Persistent reasoning** for the current tasks and a GPT‑6.3-or-later model with Persistent reasoning for later owners. Persistent is a reasoning setting, not unattended work running forever. Each owner keeps a handover note with the reference version, decisions, reproducible commands, evidence, blockers and next step so the same task can pick up where it left off.
+
+### What crosses into QA?
+
+```mermaid
+flowchart TD
+  REF["Pinned Cage reference"]
+  DEV["Feature developer<br/>Reads source, ports behavior, runs smoke tests"]
+  PACK["Sanitized evidence pack<br/>Matched frames, controls and capture receipts"]
+  QA["Independent tester<br/>Locked rules and held-back inputs"]
+  RESULT["Verdict with evidence<br/>Pass, mismatch or not yet verified"]
+  REF --> DEV
+  REF -->|"Reference captures only"| PACK
+  DEV -->|"Candidate captures and test controls"| PACK
+  PACK --> QA
+  QA --> RESULT
+  RESULT -->|"Observable findings only"| DEV
+```
+
+1. **Pin and study.** The feature owner identifies the actual Cage build and studies the relevant code, behavior and edge cases. Keep source, algorithms, pseudocode, creator notes and revealing logs on the implementation side. QA freezes its comparison rules before seeing the captures.
+2. **Port and smoke-test.** Use the [native v2 stack](Native-v2-Stack). Run the stock GTK4 Layer Shell client in the isolated labwc window, then run the native feature under the same settings. A launch proves the feature runs, not that it matches Cage.
+3. **Hand over observable evidence.** Give QA opaque build IDs, native PNGs or recordings, seed and reset controls, exact frame times, output size and scale, pixel format and capture plane, plus receipts identifying the frames and controls actually applied. Match the Cage and labwc conditions. Keep held-back QA inputs out of the creator workspace.
+4. **Review and repeat.** QA reports observable differences with evidence. Fix confirmed misses and rerun the same comparison. A deliberate behavior change gets its own acceptance rule; missing real captures mean **not yet verified**, never a pass.
+
+The 1080p nested labwc window and stock GTK4 Layer Shell demo have rendered successfully in Ubuntu26. The native Sky and real Cage-to-labwc comparison are the next gates. See [Desktop Regression](Desktop-Regression) and [Upstream Test Integration](Upstream-Test-Integration) for detailed procedures.
