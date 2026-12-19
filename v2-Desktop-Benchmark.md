@@ -2,6 +2,8 @@
 
 Chop’s Shop v2 moves from a Cage kiosk to a labwc desktop session. The goal is to keep the room, instruments, and small movements recognizable while letting normal windows live above them. Opening GIMP and Terminal is a useful smoke test, not a substitute for testing the room itself.
 
+The [native v2 session stack](Native-v2-Stack) is C/C++; Cage remains the existing Python/GTK reference. The portable app and tmux dashboard are separate. The Python test comparator is not part of the shipped session.
+
 ## How we write a test
 
 1. **Name one thing a person can observe.** Pick a clear region, label, transition, or response to an action. Write what passes and what fails before looking at the held-back reference examples.

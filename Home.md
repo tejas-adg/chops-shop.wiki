@@ -30,7 +30,7 @@ Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical roo
 
 **Engineering study:** [Keeping the Stars (A)Live](https://github.com/tejas-adg/chops-shop/wiki/Keeping-the-Stars-Live) compares Cairo, GPU-drawn stars, and reusable artwork on ChopPi. The live rendering and release are unchanged.
 
-**Next milestone:** [Roadmap to v2](https://github.com/tejas-adg/chops-shop/wiki/Roadmap-to-v2) maps the Cage-to-labwc migration, the Python desktop shell, and the Debian release path.
+**Next milestone:** [Roadmap to v2](https://github.com/tejas-adg/chops-shop/wiki/Roadmap-to-v2) maps the Cage-to-labwc migration, the native C/C++ desktop shell, and the source-build and Debian release paths.
 
 ## Read it like a tour, or like a repair manual
 

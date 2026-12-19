@@ -2,6 +2,8 @@
 
 **Status · Harness verified on synthetic inputs only.** The goal is feature-by-feature parity between the current Cage desktop and the intended session under labwc. Check the surfaces, actions, time-dependent changes and handoffs a user sees. Opening two applications is only one part of that job.
 
+The [native session target](Native-v2-Stack) is C/C++ with labwc as a separate compositor. The Python commands below exercise an independent comparator, not a deployed v2 dependency. Native build and launch checks are an additional gate.
+
 ## Find a feature
 
 | Group | Test pages |

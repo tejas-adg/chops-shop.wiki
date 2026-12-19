@@ -4,7 +4,8 @@
 
 - [v1.1.2: A Place for Progress](https://github.com/tejas-adg/chops-shop/wiki/A-Place-for-Progress)
 
-- [Roadmap to v2: From Kiosk to Desktop](https://github.com/tejas-adg/chops-shop/wiki/Roadmap-to-v2)
+- [Roadmap to v2: From Kiosk to Desktop](Roadmap-to-v2)
+- [Native v2 stack and source builds](Native-v2-Stack)
 
 - [Study: Keeping the Stars (A)Live](https://github.com/tejas-adg/chops-shop/wiki/Keeping-the-Stars-Live)
 

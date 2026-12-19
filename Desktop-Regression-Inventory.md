@@ -27,3 +27,5 @@ For every newly visible feature, record the evidence ID and time range, label, s
 Keep the first unmeasured item actionable. For color, a clean PNG can support an initial measurement without animation controls. For twinkle, the immediate blocker is an independent reset plus exact seed and frame control on the actual Cage build. If unavailable, document the missing control and proceed to the next measurable feature.
 
 [Regression overview](https://github.com/tejas-adg/chops-shop/wiki/Desktop-Regression)
+
+Track a separate [native build and launch gate](Native-v2-Stack): staged C/C++ install, full session without Python/PyGObject, and portable app without labwc/layer shell. These checks are separate from pixel and behavior parity.

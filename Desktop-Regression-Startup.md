@@ -14,3 +14,5 @@ python3 -B -m parity selftest --suite startup --fault latency --out runs/start-d
 An injected 30 ms first-presentation delay exceeded the artificial 60 Hz budget of 17 ms and returned 1. The pixels matched. Inspect the timing entry in `verification.json` and `startup` in `paired/results/report.json`. Actual entry names, ready-state action, transient surfaces, repeat runs and capture clocks remain outstanding. See [Boot-up](https://github.com/tejas-adg/chops-shop/wiki/Desktop-Regression-Boot-up) for the separate reveal requirements.
 
 [Regression overview](https://github.com/tejas-adg/chops-shop/wiki/Desktop-Regression) · [Coverage inventory](https://github.com/tejas-adg/chops-shop/wiki/Desktop-Regression-Inventory)
+
+For the [native session](Native-v2-Stack), verify that the installed entry starts the compiled shell without Python/PyGObject and leaves application windows alive when Shop restarts. Test the distinct portable app on a desktop without layer-shell support.
