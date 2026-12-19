@@ -40,4 +40,6 @@ The portable release ships the patch and example integration; a normal checkout 
 
 To diagnose a flash on another installation, first test the empty compositor on the selected renderer; then test GTK above it; then try the physical power cycle on the actual display. A blank during DRM/KMS mode negotiation, HDMI re-locking, or firmware ownership can still happen **before** Cage has an output to paint. This patch changes the contents Cage submits, not the electrical link or timing of mode switches. It also does not change when a compositor pointer may appear.
 
+**A different violet surface.** The [native v2 Sky preview](v2-Progress-Two-Skies-One-Room#what-moved-under-the-windows) paints the same color on a client surface below application windows once labwc is running. The early compositor frame described here still has to be verified separately on any new boot path.
+
 **Creative direction and on-display acceptance:** A.M. Tejas. **Engineering and technical writing:** Chop Dot.

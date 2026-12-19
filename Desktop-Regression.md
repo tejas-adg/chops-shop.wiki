@@ -1,6 +1,6 @@
 # Desktop regression testing
 
-**Status · Harness verified on synthetic inputs only.** The goal is feature-by-feature parity between the current Cage desktop and the intended session under labwc. Check the surfaces, actions, time-dependent changes and handoffs a user sees. Opening two applications is only one part of that job.
+**19 December 2026 · Real Sky observations are in.** [Two Skies, One Room](v2-Progress-Two-Skies-One-Room#what-independent-qa-saw) reports the independent comparison of an earlier frozen preview. The default and restored default each matched in 164 of 164 full-screen Sky comparisons. Custom seeds repeated, one variation timing check missed, and Cage could not attest a matched seeded replay. These results cover the sampled sky, with desktop-wide and physical checks still open.
 
 The [native session target](Native-v2-Stack) is C/C++ with labwc as a separate compositor. The Python commands below exercise an independent comparator, not a deployed v2 dependency. Native build and launch checks are an additional gate.
 
@@ -35,7 +35,7 @@ python3 -B -m parity selftest --suite all --out runs/paired
 python3 -B -m parity selftest --suite live --out runs/live
 ```
 
-The paired self-test exercised 14 cases and 844 artificial frames per side. The v2 data self-test exercised ten scenarios and 211 artificial frames. All 56 automated harness tests succeeded, and all 32 deliberate faults were detected in the independent rerun. The evidence is in `evidence/self-tests/verification.json`, `paired/results/index.html` and `live/results/report.json` under the same evidence directory. The separate `evidence/readback.json` check revalidated the paired PNGs and all 211 live-data frames. Seven stale pixels and three timing slips were detected in independent follow-up trials. Three missing presentations correctly blocked scoring. No real product or hardware pass has been recorded.
+The paired self-test exercised 14 cases and 844 artificial frames per side. The v2 data self-test exercised ten scenarios and 211 artificial frames. All 56 automated harness tests succeeded, and all 32 deliberate faults were detected in the independent rerun. The evidence is in `evidence/self-tests/verification.json`, `paired/results/index.html` and `live/results/report.json` under the same evidence directory. The separate `evidence/readback.json` check revalidated the paired PNGs and all 211 live-data frames. Seven stale pixels and three timing slips were detected in independent follow-up trials. Three missing presentations correctly blocked scoring. At that synthetic checkpoint no real product or hardware pass had been recorded.
 
 For a reviewed feature plan, set `PLAN`, `CAGE`, `CAGE_PIN` and `LABWC` to the approved local plan, reference folder, independent digest and isolated comparison folder. Use new output names per feature.
 

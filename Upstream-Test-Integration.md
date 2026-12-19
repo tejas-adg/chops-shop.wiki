@@ -1,15 +1,19 @@
 # Upstream test integration
 
-**Status: upstream test source reviewed; local run pending.** Reuse upstream tests as controls. Keep Chop’s independent capture tests separate; passing a dependency suite never certifies the violet room, twinkle or a Pi boot.
+**19 December 2026 · The visible guest control has run. Upstream suite qualification is still open.** Reuse upstream tests as controls. Keep Chop’s independent capture tests separate; passing a dependency suite never certifies the violet room, twinkle or a Pi boot.
 
 | Layer | Verified upstream coverage | What Chop adds |
 | --- | --- | --- |
 | Wayland | [Meson test definitions](https://github.com/wayland-mirror/wayland/blob/main/tests/meson.build) cover display/client connections, sockets, queues and event-loop behavior. The upstream test compositor is private to its own build. | Use a public Wayland client probe to check the isolated session socket, advertised globals and presentation evidence. Run the version-matched upstream tests separately during dependency qualification. |
-| wlroots + labwc | [labwc 0.9.3 smoke script](https://github.com/labwc/labwc/blob/0.9.3/scripts/ci/smoke-test.sh) launches labwc on wlroots’ headless backend in a temporary runtime directory and checks its process result. [Upstream build workflow](https://github.com/labwc/labwc/blob/master/.github/workflows/build.yml) also runs selected unit and sanitized runtime checks. | Run the matching smoke setup as a control. Start a separate isolated labwc instance for our own client and capture checks. Add a visible VM run later; headless success does not exercise the VM display path. |
+| wlroots + labwc | [labwc 0.9.3 smoke script](https://github.com/labwc/labwc/blob/0.9.3/scripts/ci/smoke-test.sh) launches labwc on wlroots’ headless backend in a temporary runtime directory and checks its process result. [Upstream build workflow](https://github.com/labwc/labwc/blob/master/.github/workflows/build.yml) also runs selected unit and sanitized runtime checks. | Run the matching smoke setup as a control. Start a separate isolated labwc instance for our own client and capture checks. Keep the visible VM observation separate from headless results. |
 | GTK 4 / GSK | [GTK test definitions](https://github.com/GNOME/gtk/blob/main/testsuite/meson.build) configure backend-specific runs with separate output, including rendering, widget, CSS and [visual reference tests](https://github.com/GNOME/gtk/blob/main/testsuite/reftests/README). | Adopt separately named renderer profiles and matched screenshots. Start with a pinned software-rendering profile for the comparison; exercise the VM’s normal graphics path separately. Never generate expected Cage pixels from the candidate. |
 | GTK4 Layer Shell | The [upstream integration suite](https://github.com/wmww/gtk4-layer-shell/blob/main/test/README.md) runs GTK clients against a mock Wayland compositor and checks expected and unexpected protocol messages. It also supports direct client runs for debugging on a real compositor. | Run a harmless upstream layer-only client on the same isolated labwc configuration as Chop. Check for layer configure and a presented frame, no unexpected protocol errors, and clean teardown. Do not run any session-lock tests on a live desktop. |
 
 ## First local test sequence
+
+The labwc 0.9.3 headless smoke script ran against the staged distribution executable. Both foot and labwc returned 0. The visible control caught a separate problem. The stock demo lost its DMA-BUF connection with automatic GL in the guest.
+
+The [first Sky preview](v2-Progress-Two-Skies-One-Room#what-moved-under-the-windows) exercised the stock demo and native client in that order on private labwc 0.9.3 outputs. GTK used Cairo and the compositor used GLES2 at 1920×1080, scale 1. A subsequent window check kept GIMP and a terminal alive through a Sky restart. The protocol below continues to apply to future builds.
 
 Use a disposable snapshot of the Acer’s Ubuntu26 VirtualBox guest. Record the OS, actual installed library versions, compiler, compositor revision and distro patches, VM graphics settings, renderer, output size/scale and capture method. Running a source HEAD test suite alongside distro binaries is useful exploration, not evidence about the installed version. For exact package-stack qualification use the matching distro source and patches or a clearly labeled pinned source build. Do not replace system libraries just to run a test.
 
@@ -22,4 +26,4 @@ Run selected controls with the local build as needed. Run the bigger upstream su
 
 [Regression testing](Desktop-Regression) · [Native v2 stack](Native-v2-Stack)
 
-The [upstream evidence and paired-launch runner](Desktop-Regression-Upstream-Evidence) now has verified synthetic controls that distinguish unscored version mismatches and stop after a failed stock client. No actual upstream suite or paired GUI run was scored.
+The [upstream evidence and paired-launch runner](Desktop-Regression-Upstream-Evidence) now has verified synthetic controls that distinguish unscored version mismatches and stop after a failed stock client. The synthetic runner exercise scored no actual upstream suite or paired GUI run.

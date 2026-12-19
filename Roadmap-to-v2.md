@@ -1,8 +1,10 @@
 # Roadmap to v2: From Kiosk to Desktop
 
-**Decision:** the full v2 session is native C/C++ on upstream labwc. The portable app and tmux dashboard stay separate. See the [native stack and source-build plan](Native-v2-Stack). **Status:** engineering roadmap, not an implementation, release, or change to the reference machine. v1.1.2 remains the released desktop application. We can make preview builds before calling anything v2.
+**Decision** · The full v2 session is native C/C++ on upstream labwc. The portable app and tmux dashboard stay separate. See the [native stack and source-build plan](Native-v2-Stack). This page describes the roadmap. v1.1.2 remains the released desktop application.
 
 The test is simple to describe: open GIMP and a terminal as independent windows. Move, switch, minimize, maximize and close either one. When they move away, Chop is still in his room, the stars are still twinkling, and the Workbench hasn’t missed a note. This is a real login session, not a fullscreen Shop window with a launcher pasted over it.
+
+**19 December 2026 · [Two Skies, One Room](v2-Progress-Two-Skies-One-Room)** follows the first native background from a nested labwc window to a shareable sky. The preview covers violet and the stars. The exit tests below still apply to the full session.
 
 - **Keep:** the artwork, programmatic animation, intended cadence, visual timing, typography, Chop’s behavior, Workbench protocol, Cairo, and the violet handoff aesthetic.
 - **Change:** who owns the screen, where the Shop surface lives, how apps launch, how focus and sessions work, and how we install, test and recover the system.
@@ -88,7 +90,7 @@ Start with verified Debian-family dependencies on amd64 and arm64. Use the nativ
 
 ## What we do first
 
-A small reviewable branch, no hardware rollout: retain the unchanged Cage reference, then stage a native opt-in session with one desktop layer. Open Terminal and GIMP above it and restart only Shop. Capture and compare native background color and seeded twinkle before expanding the port.
+The first milestone called for a small reviewable branch, an unchanged Cage reference and one native desktop layer. The [nested window check](v2-Progress-Two-Skies-One-Room#what-moved-under-the-windows) now covers a terminal and GIMP above that layer. The observed default sky matched. Formal replay with a chosen seed on Cage and the full login session remain open.
 
 ## Release diary and future desktop ideas
 
@@ -137,10 +139,10 @@ flowchart TB
 | Role | Responsibility | Status |
 | --- | --- | --- |
 | **Tejas and Chop Dot · project leads** | Agree on which behavior stays and which changes. Coordinate shared interfaces, capture conditions and the QA handoff. | Active |
-| **Sky · feature developer** | Own the violet background and natural twinkle, plus test-only seed, reset and frame-time controls. Start with a 1920×1080, 1× nested labwc window in Ubuntu26; GNOME stays in place. | First implementation task |
+| **Sky · feature developer** | Own the violet background, natural twinkle and optional shareable worlds. Seed, density and variation describe a favorite sky. Reset and exact frame time remain developer and QA controls. | Classic and custom previews running at 1920×1080, 1× in nested labwc |
 | **Globe · feature developer** | Own globe views, year-round illumination and dynamic markers as one feature area. | Planned |
 | **Solar Instrument · feature developer** | Own the instrument and its view configurations, including how each view responds to fixed inputs. | Planned |
-| **Desktop Regression · independent QA** | Own the locked comparison rules, held-back cases and verdict. Reuse the existing tester so developers don’t grade their own work. | Test kit verified on synthetic inputs; real parity pending |
+| **Desktop Regression · independent QA** | Own the locked comparison rules, held-back cases and verdict. Reuse the existing tester so developers don’t grade their own work. | Original and restored Sky matched in the sampled frames. One variation timing check missed. Formal seeded Cage replay remains open. |
 
 Use **GPT‑6.3 Astra with Persistent reasoning** for the current tasks and a GPT‑6.3-or-later model with Persistent reasoning for later owners. Persistent is a reasoning setting, not unattended work running forever. Each owner keeps a handover note with the reference version, decisions, reproducible commands, evidence, blockers and next step so the same task can pick up where it left off.
 
@@ -166,4 +168,4 @@ flowchart TD
 3. **Hand over observable evidence.** Give QA opaque build IDs, native PNGs or recordings, seed and reset controls, exact frame times, output size and scale, pixel format and capture plane, plus receipts identifying the frames and controls actually applied. Match the Cage and labwc conditions. Keep held-back QA inputs out of the creator workspace.
 4. **Review and repeat.** QA reports observable differences with evidence. Fix confirmed misses and rerun the same comparison. A deliberate behavior change gets its own acceptance rule; missing real captures mean **not yet verified**, never a pass.
 
-The 1080p nested labwc window and stock GTK4 Layer Shell demo have rendered successfully in Ubuntu26. The native Sky and real Cage-to-labwc comparison are the next gates. See [Desktop Regression](Desktop-Regression) and [Upstream Test Integration](Upstream-Test-Integration) for detailed procedures.
+The stock GTK4 Layer Shell demo and the native Sky both presented inside GNOME. In the developer’s window check, a terminal and GIMP stayed open when Sky restarted. The [independent Sky results](v2-Progress-Two-Skies-One-Room#what-independent-qa-saw) cover a frozen candidate. The later keepsake changes need their own review. See [Desktop Regression](Desktop-Regression) and [Upstream Test Integration](Upstream-Test-Integration) for the procedures.

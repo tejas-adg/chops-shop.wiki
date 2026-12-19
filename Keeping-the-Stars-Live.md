@@ -46,4 +46,6 @@ ChopPi stayed on the original renderer. The stars, Chop’s Corner, solar instru
 
 If a future distribution offers a higher frame rate on capable hardware, the useful promise is the **same live room with a different cadence**. It should be an option earned by testing on that hardware, not a requirement for running the Shop.
 
+**19 December 2026 · [Two Skies, One Room](v2-Progress-Two-Skies-One-Room)** picks up a different thread. Could we keep the original Cairo sky when ordinary windows move above it, and could someone else replay a favorite twinkle from a short code? The Pi measurements here belong to the earlier rendering study.
+
 **Related:** [Inside a frame](https://github.com/tejas-adg/chops-shop/wiki/Inside-a-Frame) · [Violet Before the Stars](https://github.com/tejas-adg/chops-shop/wiki/Violet-Before-the-Stars) · [GTK drawing model](https://docs.gtk.org/gtk4/drawing-model.html) · [Linux DRM usage counters](https://docs.kernel.org/next/gpu/drm-usage-stats.html)

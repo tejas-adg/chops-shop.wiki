@@ -1,6 +1,6 @@
 # Coverage inventory
 
-**Status · Initial inventory from the requested behaviors.** There is no approved desktop tour or complete behavior catalog yet. Every product row below is unmeasured. The priority labels choose what to run when fixtures arrive. They do not imply implementation status.
+**Coverage update · 19 December 2026.** The initial inventory began with every product row unmeasured. We now have [full-screen Sky comparisons and custom-world repeats](v2-Progress-Two-Skies-One-Room#what-independent-qa-saw). The table lists the evidence each check needs. It still takes a sanitized tour to establish complete desktop coverage.
 
 | Priority | Visible target | Evidence required before scoring |
 | --- | --- | --- |
@@ -24,7 +24,7 @@ The kit includes `fixtures/observable-inventory.csv` for tracking the missing ev
 
 For every newly visible feature, record the evidence ID and time range, label, state before input, action, visible outcome, dynamic dependencies, reset, timing source, relevant regions, known defects and proposed priority. Add an individual wiki page and a scoped case before marking it covered. A recording can establish inventory. Lossless evidence with the right controls is required for a scored replay.
 
-Keep the first unmeasured item actionable. For color, a clean PNG can support an initial measurement without animation controls. For twinkle, the immediate blocker is an independent reset plus exact seed and frame control on the actual Cage build. If unavailable, document the missing control and proceed to the next measurable feature.
+For Sky, keep the observed default appearance separate from an exact replay under chosen controls. The remaining gap is acknowledgement of the applied seed, reset and logical time on Cage. A new process or a screen copy alone cannot supply it.
 
 [Regression overview](https://github.com/tejas-adg/chops-shop/wiki/Desktop-Regression)
 

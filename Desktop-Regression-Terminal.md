@@ -1,6 +1,6 @@
 # Terminal handoff
 
-**Status · Proposed user route only. No desktop Terminal was launched.**
+**19 December 2026 · Typing through a Sky restart.** The developer opened a real terminal in [the nested preview](v2-Progress-Two-Skies-One-Room#what-moved-under-the-windows). It accepted text even while the background client was absent. The independent launcher, focus and timed return comparison below remains open.
 
 Request the actual user entry, focus, keyboard and dismissal behavior. Use an isolated disposable profile with a generic prompt, no saved history, private paths, machine names or credentials. Keep all evidence synthetic. Where supported, type a harmless unique text marker into the prompt and clear it without executing it. Observe focus, visible response, cancellation and return to the desktop.
 

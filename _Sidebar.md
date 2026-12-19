@@ -4,6 +4,8 @@
 
 - [v1.1.2: A Place for Progress](https://github.com/tejas-adg/chops-shop/wiki/A-Place-for-Progress)
 
+- [v2 Progress · Two Skies, One Room](https://github.com/tejas-adg/chops-shop/wiki/v2-Progress-Two-Skies-One-Room)
+
 - [Roadmap to v2: From Kiosk to Desktop](Roadmap-to-v2)
 - [Native v2 stack and source builds](Native-v2-Stack)
 

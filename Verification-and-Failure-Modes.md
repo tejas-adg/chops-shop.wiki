@@ -31,3 +31,5 @@ When testing visual changes, compare the same time and seeded state first, then 
 [Back to the wiki home](https://github.com/tejas-adg/chops-shop/wiki)
 
 **V1.0.3 follow-up:** [The Last Light in the Shop](https://github.com/tejas-adg/chops-shop/wiki/The-Last-Light-in-the-Shop) covers opt-in shutdown integration, the failed real handoff and the final validation. This chapter's original source anchors remain on v1.0.2.
+
+**v2 example.** [How we checked a particular twinkle](v2-Progress-Two-Skies-One-Room#how-we-checked-a-particular-twinkle) follows one requested time through a native presentation receipt and a separate output copy. It explains why even an exact PNG cannot establish a reset on the reference application.

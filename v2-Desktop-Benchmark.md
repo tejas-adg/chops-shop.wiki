@@ -32,6 +32,8 @@ The startup and shutdown scenes may preserve the old style while intentionally c
 
 ## What a pass means
 
-Report three results separately: **Cage parity**, **external correctness** where a public reference applies, and **actual boot/shutdown on spare hardware**. A simulated session cannot prove HDMI or physical shutdown. At kickoff, the harness has been verified on synthetic inputs; no real Cage-to-labwc parity or hardware pass has been recorded. See the [individual feature pages and reproduction commands](Desktop-Regression) for the checks and their evidence.
+**First worked example · 19 December 2026.** The [independent Sky comparison](v2-Progress-Two-Skies-One-Room#what-independent-qa-saw) separated appearance, custom-world repeatability and timing. An exact restored image can coexist with a timing miss. The [exploratory search across eight tiles](v2-Progress-Two-Skies-One-Room#could-a-custom-seed-find-the-original) asked a different question and supplied no acceptance threshold.
+
+Report three results separately: **Cage parity**, **external correctness** where a public reference applies, and **actual boot/shutdown on spare hardware**. A simulated session cannot prove HDMI or physical shutdown. At kickoff the harness had been verified on synthetic inputs. No real Cage-to-labwc parity or hardware pass had been recorded at that point. See the [individual feature pages and reproduction commands](Desktop-Regression) for the checks and their evidence.
 
 [Back to the v2 roadmap](Roadmap-to-v2)

@@ -2,6 +2,8 @@
 
 **Direction, not a release:** The full Chop’s Shop labwc desktop session will be a native C/C++ build, not a wrapper around the Python desktop.
 
+**First working example · 19 December 2026.** The [Sky developer preview](v2-Progress-Two-Skies-One-Room#what-moved-under-the-windows) uses C++17, CMake/CTest, GTK 4, GIO, Cairo and GTK4 Layer Shell. We ran it on a single nested Wayland output with upstream labwc as a separate process. The installed Sky client has no Python runtime dependency. Login, other outputs and packaging remain separate work.
+
 | Layer | v2 target |
 | --- | --- |
 | Compositor | Upstream [labwc](https://labwc.github.io/) (C, Wayland/wlroots) runs as a separate process. Use its configuration and public protocols, not a fork or private compositor internals. |

@@ -39,3 +39,5 @@ python3 -B -m native_session verify --root "$SHOP_ROOT" --policy "$SHOP_POLICY" 
 Read `report.json` for route-specific issues and gaps. See `native_session/docs/OPERATOR.md` in the kit for the policy schema and paired workflow.
 
 **Recorded status, 19 December 2026.** All 71 independent synthetic tests passed, including the package, launch, protocol, command-line and upstream gates. The artificial client produced a Cairo test card. No real compositor presented it. No native Shop package, real GTK/layer-shell launch, Cage parity, portable application or hardware action was measured. The cloud host denied direct Unix socket creation. A test marker established only the private directory handoff. Real evidence still requires a suitable isolated GUI host and approved inputs.
+
+**Separate guest observation.** A staged native [Sky background](v2-Progress-Two-Skies-One-Room#what-moved-under-the-windows) subsequently presented under nested labwc and restarted without taking the application windows down. That exercise began inside an existing login. Public session selection, package isolation and login recovery still need the procedure above.

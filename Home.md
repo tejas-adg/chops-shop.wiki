@@ -6,6 +6,10 @@ Chop’s Shop began as text on a Linux console. In V1 it runs as a graphical roo
 
 [Latest release](https://github.com/tejas-adg/chops-shop/releases/tag/v1.1.2) · [V1.0.2 reference source](https://github.com/tejas-adg/chops-shop/tree/e0477231df9093b7123d62eec136f93c0646a3e3) · [Diary After Dark: A Shared Sky](https://github.com/tejas-adg/tejas-adg/wiki/A-Shared-Sky)
 
+**v2 developer preview · [Two Skies, One Room](https://github.com/tejas-adg/chops-shop/wiki/v2-Progress-Two-Skies-One-Room)**
+
+You can now give someone a sky in a message. The original violet and stars still greet you by default. Follow one twinkle from a world code to a pixel, then see which parts of the sky survived an independent comparison.
+
 **Patch notes:** [V1.0.2: Room for the Map](https://github.com/tejas-adg/chops-shop/wiki/V102-Room-for-the-Map) | [V1.0.0 source checkpoint](https://github.com/tejas-adg/chops-shop/releases/tag/v1.0.0)
 
 [GTK smoke tests](https://github.com/tejas-adg/chops-shop/wiki/GTK-Smoke-Tests) | [V1.0.1 patch notes](https://github.com/tejas-adg/chops-shop/wiki/V101-Opposite-Inks)

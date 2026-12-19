@@ -1,6 +1,6 @@
 # Seeded star twinkle
 
-**Status · Reproducibility and fault checks exercised on artificial cards. Exact Cage replay unmeasured.**
+**19 December 2026 · [Independent observations of the native Sky](v2-Progress-Two-Skies-One-Room#what-independent-qa-saw).** Each of two public custom seeds replayed at all 41 requested times, and the two seeds differed at every time. The original and restored default matched the sampled Cage images. A matching seed, reset and tick on Cage remain unmeasured. The artificial checks below document the original method.
 
 ## Inputs
 
