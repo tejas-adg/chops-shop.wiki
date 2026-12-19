@@ -30,6 +30,6 @@ The startup and shutdown scenes may preserve the old style while intentionally c
 
 ## What a pass means
 
-Report three results separately: **Cage parity**, **external correctness** where a public reference applies, and **actual boot/shutdown on spare hardware**. A simulated session cannot prove HDMI or physical shutdown. At kickoff, the test design and harness are in progress; no real Cage-to-labwc parity or hardware pass has been recorded. Individual feature pages will carry the runnable checks and their evidence.
+Report three results separately: **Cage parity**, **external correctness** where a public reference applies, and **actual boot/shutdown on spare hardware**. A simulated session cannot prove HDMI or physical shutdown. At kickoff, the harness has been verified on synthetic inputs; no real Cage-to-labwc parity or hardware pass has been recorded. See the [individual feature pages and reproduction commands](Desktop-Regression) for the checks and their evidence.
 
 [Back to the v2 roadmap](Roadmap-to-v2)
