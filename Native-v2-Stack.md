@@ -29,3 +29,5 @@ Source portability is the goal, not a claim of universal distro support. Labwc a
 [Roadmap to v2](Roadmap-to-v2) · [Independent desktop regression testing](Desktop-Regression)
 
 See [upstream test integration](Upstream-Test-Integration) for version-matched dependency controls and the first VirtualBox run.
+
+The [native session acceptance kit](Desktop-Regression-Native-Session) now documents the runnable package and public-entry checks, including the [portable app isolation cases](Desktop-Regression-Portable-Isolation). The product port itself is still separate.

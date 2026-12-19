@@ -21,3 +21,5 @@ Use a disposable snapshot of the Acer’s Ubuntu26 VirtualBox guest. Record the 
 Run selected controls with the local build as needed. Run the bigger upstream suites when qualifying a dependency version or changing the distro/renderer, not on every starfield edit. Call their own runners and store logs; do not vendor their private test helpers into Shop.
 
 [Regression testing](Desktop-Regression) · [Native v2 stack](Native-v2-Stack)
+
+The [upstream evidence and paired-launch runner](Desktop-Regression-Upstream-Evidence) now has verified synthetic controls that distinguish unscored version mismatches and stop after a failed stock client. No actual upstream suite or paired GUI run was scored.
