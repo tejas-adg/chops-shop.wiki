@@ -85,3 +85,23 @@ On the guest, the preview itself averaged **about 0.75% of total CPU capacity**.
 The Acer’s fans were still audible after the preview closed. A separate eight-second check of Linux per-process CPU counters (`/proc/<pid>/stat`) found two instances of OpenSSH’s `ssh-add`, the helper that loads keys into an SSH agent. They were using **99.5% and 98.6% of one logical CPU each**. Together that’s almost two full virtual CPUs, or **11.0% of Ubuntu26’s 18-vCPU capacity** during that follow-up sample. Both helpers predated the preview comparison. Their later readings explain part of the background load, not an exact amount to subtract from the earlier table.
 
 We stopped only those two helpers. Ubuntu26 and the parent SSH agent stayed running, and the fans audibly settled. In separate short Windows samples, the VirtualBox process dropped from **11.6% to 7.4%** of the Acer’s total CPU capacity. The Chop Workbench link uses its own dedicated SSH key and does not rely on the agent; its status check still reached ChopPi afterward.
+
+## Clean repeat: one minute off, one minute on
+
+After stopping the two spinning SSH helpers, we repeated the comparison in the opposite order. The same Ubuntu26 VM stayed running: first with the preview **off**, then with the same opaque **1920×1080, scale 1** preview of classic Sky and Chop’s Corner running by itself. We let it settle before sampling. Each state was measured for at least 65 seconds on both Windows and Ubuntu; the host and guest samples overlapped almost completely. No `ssh-add` processes were seen at either end of either guest window.
+
+| Measurement | Preview off | Preview on |
+| --- | ---: | ---: |
+| Ubuntu26 · total CPU across 18 virtual CPUs | 0.76% | 1.43% |
+| Ubuntu26 · GNOME Shell/Mutter CPU, as a share of one logical core | 1.59% | 7.29% |
+| Ubuntu26 · Sky and Corner app CPU, as a share of one logical core | Not running | 10.96% |
+| Ubuntu26 · nested labwc CPU, as a share of one logical core | Not running | 4.43% |
+| Ubuntu26 · combined preview resident memory | Not running | 169 MiB |
+| Ubuntu26 · average total RAM in use | 3,613 MiB | 3,595 MiB |
+| Windows · total CPU across 24 logical processors | 4.44% | 7.83% |
+| Windows · VirtualBox process CPU, as a share of host capacity | 2.95% | 6.18% |
+| Windows · VirtualBox busiest 3D engine for each sample, average | 4.45% | 14.09% |
+
+The preview processes themselves averaged **0.86% of the VM’s total CPU capacity**. The Windows VirtualBox process rose by **3.23 percentage points** of host CPU capacity. The guest sees the app and its compositors; Windows also sees the work VirtualBox does to present the VM, so the two percentages are not interchangeable. The lower whole-guest RAM number with the preview on is background variation in this pair of snapshots, not a memory saving from opening the preview. The 169 MiB is summed resident memory and can count shared pages twice.
+
+**Method.** December 20 UTC (December 19 Pacific). Ubuntu used Linux process and system counters at roughly one-second intervals: **01:14:39.916–01:15:45.231** off (65.32 s) and **01:18:23.594–01:19:28.627** on (65.03 s). Windows used cumulative system and VirtualBox process CPU time plus 65 samples of the VM process’s 3D-engine counters per phase: **01:14:39.945–01:15:46.020** off (66.07 s) and **01:18:23.651–01:19:29.753** on (66.10 s). The engine number is not whole-GPU utilization. These measurements are a single paired run of the nested VM preview, without screen recording. They do not measure frame rate or predict performance on the Pi.
