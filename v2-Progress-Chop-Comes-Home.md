@@ -59,3 +59,23 @@ The average paint rates were close; that’s not a claim that every frame was eq
 We can save the VHS filter for a day when we actually want one. For now the violet room has its sky, its little lamp, and Chop.
 
 **What’s next:** keep physical-display cadence as its own check. The mouse and new interactions can be a separate milestone, now that we have a visual baseline.
+
+## ⏱️ What the live preview cost
+
+Before closing the real 1920×1080 opaque preview, we measured the same Acer and Ubuntu26 setup with it running. Then we closed only Chop’s Corner and its nested labwc compositor and measured again. GNOME and VirtualBox stayed up. No screen recording or graphics settings changes were involved.
+
+| Measurement | Preview running | Preview closed |
+| --- | ---: | ---: |
+| Ubuntu26 · total CPU across 18 virtual CPUs | 11.00% | 10.40% |
+| Ubuntu26 · RAM in use | 3,693 MiB | 3,483 MiB |
+| Ubuntu26 · Corner plus nested labwc CPU, as a share of one logical core | 13.43% | Not running |
+| Ubuntu26 · combined preview resident memory, which can count shared pages twice | 170 MiB | Not running |
+| Ubuntu26 · GNOME Shell/Mutter CPU, as a share of one logical core | 5.63% | 3.13% |
+| Windows · VirtualBox process CPU, as a share of all 24 logical cores | 13.60% | 11.54% |
+| Windows · VirtualBox busiest 3D engine for each sample, average | 11.52% | 4.70% |
+| Windows · total CPU | 16.31% | 16.40% |
+| Windows · VirtualBox resident memory at the end of the sample | 20.48 GiB | 20.47 GiB |
+
+On the guest, the preview itself averaged **about 0.75% of total CPU capacity**. On Windows, VirtualBox’s process used less CPU and showed less 3D activity after the window closed, but overall Windows CPU and the VM’s resident memory barely moved. The GPU number is a Windows engine counter for the VirtualBox process, not total GPU usage or a frame rate. The 210 MiB guest-wide RAM difference also includes other activity; it is not a claim that the preview alone used 210 MiB.
+
+**Method.** December 20 UTC (December 19 Pacific). Guest windows: 00:57:04.896–00:57:34.909 and 00:58:00.897–00:58:30.903, using Linux CPU and memory counters sampled roughly once per second. Windows windows: 00:56:31.702–00:57:04.369 and 00:59:22.000–00:59:53.796, using cumulative VirtualBox process CPU time and 31 Windows CPU and GPU samples per window. The preview stopped at 00:57:50.873 UTC. These were nearby but not simultaneous windows, with no scripted background workload. The comparison is useful as a snapshot of this setup, not a precise isolation of costs. It does not remeasure presentation cadence, measure the guest GPU, or benchmark a standalone labwc session on real hardware.
