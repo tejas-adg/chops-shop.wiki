@@ -24,6 +24,7 @@
 - [Native stack and builds](https://github.com/tejas-adg/chops-shop/wiki/Native-v2-Stack)
 - [Two Skies, One Room](https://github.com/tejas-adg/chops-shop/wiki/v2-Progress-Two-Skies-One-Room) *(preview)*
 - [Chop Comes Home](https://github.com/tejas-adg/chops-shop/wiki/v2-Progress-Chop-Comes-Home) *(preview)*
+- [A Quiet Top Edge](https://github.com/tejas-adg/chops-shop/wiki/v2-Progress-A-Quiet-Top-Edge) *(preview and staging)*
 
 **📓 Version history**<br>
 *Oldest → newest · UTC*
